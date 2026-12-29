@@ -1,0 +1,46 @@
+apt:
+  depends:
+  - ros-jazzy-urdf
+  distribution: noble
+  install:
+  - ros-jazzy-xgc-scout-description
+  package_architectures:
+    ros-jazzy-xgc-scout-description:
+    - amd64
+    - arm64
+  packages:
+  - ros-jazzy-xgc-scout-description
+id: xgc-ros-jazzy-scout-description
+kind: ros2-apt
+name: Scout Mini Description (Jazzy)
+ownership:
+  paths:
+  - /opt/ros/jazzy/share/scout_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/packages/scout_description
+release:
+  apt_versions:
+    noble: 0.4.10-4
+  ci_workflow: ci.yml
+  ref: jazzy
+  repository: XGroundControl/xgc-scout-description
+  workflow: release.yml
+ros:
+  distro: jazzy
+  packages:
+  - scout_description
+schema: xgc2.product.v1
+summary: Scout Mini visual description for ROS Jazzy.
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-jazzy-xgc-scout-description
+
+    '
+  smoke_test: 'source /opt/ros/jazzy/setup.bash
+
+    ros2 pkg prefix scout_description
+
+    test -f /opt/ros/jazzy/share/scout_description/urdf/scout_visual.urdf
+
+    '
+version: 0.4.10-4
