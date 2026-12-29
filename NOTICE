@@ -1,0 +1,20 @@
+Scout Mini Description
+
+Scout model assets come from AgileX scout_ros and ugv_gazebo_sim,
+scout/scout_description. The description descends from Clearpath Husky.
+https://github.com/agilexrobotics/ugv_gazebo_sim
+https://github.com/agilexrobotics/scout_ros
+The chassis and wheel DAE files have reduced specular reflections.
+See LICENSE for the original notices and BSD 3-Clause terms.
+
+Visual URDF files and any reduced meshes adapt these materials for ROS.
+MODEL_ASSET_NOTICE.md identifies the upstream models. Existing licenses
+and any earlier permissions remain in effect. No trademark rights are granted.
+
+Copyright 2026 XGC-Team contributors.
+Only the original XGC model contributions and documentation are licensed
+under CC BY-NC 4.0. See LICENSES/CC-BY-NC-4.0.txt.
+
+New XGC distribution scripts, workflows and the release inventory test
+are licensed under LicenseRef-XGC-NonCommercial-1.0.
+See LICENSES/LicenseRef-XGC-NonCommercial-1.0.txt.
