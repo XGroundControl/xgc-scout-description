@@ -1,0 +1,43 @@
+apt:
+  depends:
+  - ros-melodic-urdf
+  distribution: bionic
+  install:
+  - ros-melodic-xgc-scout-description
+  package_architectures:
+    ros-melodic-xgc-scout-description:
+    - amd64
+    - arm64
+  packages:
+  - ros-melodic-xgc-scout-description
+id: xgc-ros-melodic-scout-description
+kind: ros1-apt
+name: Scout Mini Description (Melodic)
+ownership:
+  paths:
+  - /opt/ros/melodic/share/scout_description
+release:
+  apt_versions:
+    bionic: 0.4.10-5
+  ci_workflow: ci.yml
+  ref: melodic
+  repository: XGroundControl/xgc-scout-description
+  workflow: release.yml
+ros:
+  distro: melodic
+  packages:
+  - scout_description
+schema: xgc2.product.v1
+summary: Scout Mini visual description for ROS Melodic.
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-melodic-xgc-scout-description
+
+    '
+  smoke_test: 'test -f "$(rospack find scout_description)/urdf/scout_visual.urdf"
+
+    test ! -d "$(rospack find scout_description)/launch"
+
+    '
+version: 0.4.10-5

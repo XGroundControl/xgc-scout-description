@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>scout_description</name>
+  <version>0.4.10</version>
+  <description>Scout Mini visual description for ROS Melodic.</description>
+
+  <author>Ryan Gariepy</author>
+  <author>Prasenjit Mukherjee</author>
+  <author>Mike Purvis</author>
+  <author>Paul Bovbel</author>
+  <author>Devon Ash</author>
+
+  <maintainer email="apt@xgroundcontrol.com">XGroundControl Maintainers</maintainer>
+  <url type="repository">https://github.com/XGroundControl/xgc-scout-description</url>
+  <license>BSD-3-Clause</license>
+  <license>CC-BY-NC-4.0</license>
+  <license>LicenseRef-XGC-NonCommercial-1.0</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <exec_depend>urdf</exec_depend>
+  <test_depend>python3</test_depend>
+
+  <export>
+  </export>
+</package>
