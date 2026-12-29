@@ -1,0 +1,43 @@
+apt:
+  depends:
+  - ros-noetic-urdf
+  distribution: focal
+  install:
+  - ros-noetic-xgc-scout-description
+  package_architectures:
+    ros-noetic-xgc-scout-description:
+    - amd64
+    - arm64
+  packages:
+  - ros-noetic-xgc-scout-description
+id: xgc-ros-noetic-scout-description
+kind: ros1-apt
+name: Scout Mini Description (Noetic)
+ownership:
+  paths:
+  - /opt/ros/noetic/share/scout_description
+release:
+  apt_versions:
+    focal: 0.4.10-19
+  ci_workflow: ci.yml
+  ref: noetic
+  repository: XGroundControl/xgc-scout-description
+  workflow: release.yml
+ros:
+  distro: noetic
+  packages:
+  - scout_description
+schema: xgc2.product.v1
+summary: Scout Mini visual description for ROS Noetic.
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-noetic-xgc-scout-description
+
+    '
+  smoke_test: 'test -f "$(rospack find scout_description)/urdf/scout_visual.urdf"
+
+    test ! -d "$(rospack find scout_description)/launch"
+
+    '
+version: 0.4.10-19
